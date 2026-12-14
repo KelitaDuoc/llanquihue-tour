@@ -1,6 +1,6 @@
 package model;
 
-public class Guia {
+public class Guia implements  Registrable{
 
     private String nombre;
     private String especialidad;
@@ -37,6 +37,13 @@ public class Guia {
             throw new IllegalArgumentException("Especialidad obligatoria");
         }
         this.especialidad = especialidad.trim();
+    }
+    @Override
+    public String mostrarResumen() {
+        return "Guía: " +
+                nombre +
+                " - Especialidad: " +
+                especialidad;
     }
 
     @Override

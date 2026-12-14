@@ -23,8 +23,8 @@ public class GestorDatos {
                 continue;
                 }
                 String [] campos = linea.split(";", -1);
-                if (campos.length !=3) {
-                    System.out.println("Se omite linea " + numeroLinea + " porque no tiene 3 campos");
+                if (campos.length != 5) {
+                    System.out.println("Se omite linea " + numeroLinea + " porque no tiene 5 campos");
                     continue;
                 }
                 try {
@@ -32,7 +32,10 @@ public class GestorDatos {
                     String destino = campos[1].trim();
                     int precio = Integer.parseInt(campos[2].trim());
 
-                    Guia guia = new Guia("Juan Pérez", "Turismo regional");
+                    String nombreGuia = campos[3].trim();
+                    String especialidad = campos[4].trim();
+
+                    Guia guia = new Guia(nombreGuia, especialidad);
                     Tour tour = new Tour(nombre, destino, precio, guia);
 
                     listaTour.add(tour);

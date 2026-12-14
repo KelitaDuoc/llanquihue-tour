@@ -1,6 +1,6 @@
-Tour Volcan Osorno;Puerto Varas;45000
-Tour Lago Llanquihue;Llanquihue;12000
-Tour Paseo Frutillar;Frutillar;25000
-Tour Puerto Montt;Puerto Montt;30000
-Tour Chiloe Tradicional;Chiloe;25000
-Tour Completo;Frutillar;0
+Tour Volcan Osorno;Puerto Varas;45000;Juan Pérez;Aventura
+Tour Lago Llanquihue;Llanquihue;12000;María Soto;Naturaleza
+Tour Paseo Frutillar;Frutillar;25000;Carlos Díaz;Patrimonio
+Tour Puerto Montt;Puerto Montt;30000;Ana Torres;Historia
+Tour Chiloe Tradicional;Chiloe;25000;Pedro Muñoz;Cultural
+Tour Completo;Frutillar;35000;Laura Prieto;Turismo
